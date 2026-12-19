@@ -1,0 +1,65 @@
+{
+  "note": "All rows carry the source link the figure came from and the date it was checked. Update via eval/verify.md before every submission.",
+  "fellowships": [
+    {
+      "id": "inspire-she",
+      "name": "DST INSPIRE Scholarship (SHE)",
+      "who": "Top 1% in Class 12 board exams, pursuing BSc/BS/Int MS in natural sciences",
+      "money": "Rs 80,000/year (Rs 5,000/month + Rs 20,000 summer grant)",
+      "tenure": "Up to 5 years",
+      "fee": "None",
+      "documents": "Board marksheets, admission proof, bank details",
+      "last_date": "Check portal (annual window)",
+      "url": "https://online-inspire.gov.in/",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "ugc-jrf",
+      "name": "UGC-NET Junior Research Fellowship",
+      "who": "NET-qualified candidates starting PhD/MPhil",
+      "money": "Rs 37,000/month (years 1-2), Rs 42,000/month (years 3-5) + HRA",
+      "tenure": "5 years",
+      "fee": "Rs 1,150 general / Rs 600 reserved (exam fee)",
+      "documents": "NET certificate, admission letter, bank details",
+      "last_date": "Follows UGC-NET cycle (twice yearly)",
+      "url": "https://www.ugc.gov.in/",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "csir-jrf",
+      "name": "CSIR JRF (Lectureship track)",
+      "who": "CSIR-NET qualified science postgraduates",
+      "money": "Rs 37,000/month (years 1-2), Rs 42,000/month thereafter + HRA",
+      "tenure": "5 years",
+      "fee": "Exam fee per CSIR notification",
+      "documents": "CSIR-NET certificate, university admission proof",
+      "last_date": "Follows CSIR-NET cycle (twice yearly)",
+      "url": "https://csirhrdg.res.in/",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "pmrf",
+      "name": "PM Research Fellowship (PMRF)",
+      "who": "Outstanding students pursuing PhD in IISc/IITs/NITs (direct or via Lateral entry)",
+      "money": "Rs 70,000/month (years 1-2), Rs 75,000/month (years 3-5) + Rs 2,00,000/year research grant",
+      "tenure": "Up to 5 years",
+      "fee": "None",
+      "documents": "Institute nomination, academic transcripts",
+      "last_date": "Two selection cycles yearly via institutes",
+      "url": "https://pmrf.in/",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "kvpysx",
+      "name": "Kishore Vaigyanik Protsahan Yojana (KVPY) stream — superseded by INSPIRE",
+      "who": "Historical: KVPY merged into INSPIRE-SHE since 2023",
+      "money": "See INSPIRE-SHE row",
+      "tenure": "See INSPIRE-SHE row",
+      "fee": "None",
+      "documents": "See INSPIRE-SHE row",
+      "last_date": "See INSPIRE-SHE row",
+      "url": "https://online-inspire.gov.in/",
+      "checked_on": "2026-12-20"
+    }
+  ]
+}
