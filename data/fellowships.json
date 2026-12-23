@@ -12,8 +12,8 @@
       "last_date": "Check portal (annual window)",
       "url": "https://online-inspire.gov.in/",
       "checked_on": "2026-12-23",
-      "verify_status": "blocked",
-      "verify_note": "site unreachable this run (TLS cert failure on online-inspire.gov.in); portal itself live historically; retry via browser"
+      "verify_status": "partial",
+      "verify_note": "portal loads in browser (fetch-tier TLS fail only); homepage live with Scholarship/Fellowship/Faculty menus, no call-window status visible on homepage; deeper section read next pass"
     },
     {
       "id": "ugc-jrf",
@@ -111,8 +111,8 @@
       "url": "https://www.nbhm.dae.gov.in/",
       "checked_on": "2026-12-23",
       "source_note": "nbhm.dae.gov.in",
-      "verify_status": "blocked",
-      "verify_note": "nbhm.dae.gov.in TLS-blocked this run (both www and apex); retry via browser"
+      "verify_status": "verified",
+      "verify_note": "2027 cycle LIVE (nbhm + imsc.res.in/~nbhm): applications by 10 Jan 2027 23:59 IST, written test Sat 30 Jan 2027 10:30-13:30 IST, portal nbhmexam.puchd.ac.in (fee Rs 400 / Rs 700 both schemes); stipend Rs 37k/mo yrs 1-2, Rs 42k after review; site itself TLS-blocked from this network, facts via official imsc.res.in NBHM page"
     },
     {
       "id": "dst-inspire-faculty",
@@ -175,11 +175,11 @@
       "fee": "None",
       "documents": "Research proposal, registration proof, guides consent",
       "last_date": "Annual call (usually mid-year)",
-      "url": "https://ncert.nic.in/",
+      "url": "https://form.ncert.org.in/doctoral_fellowship/",
       "checked_on": "2026-12-23",
       "source_note": "ncert.nic.in",
-      "verify_status": "blocked",
-      "verify_note": "ncert.nic.in TLS-blocked this run; retry via browser"
+      "verify_status": "verified",
+      "verify_note": "2026 cycle OPEN: applications invited Nov 2026, 10 fellowships, stipend ~Rs 25k/mo, official advt NDF_Advt_ENG_2026.pdf on ncert.nic.in, apply at form.ncert.org.in/doctoral_fellowship"
     },
     {
       "id": "icssr-doctoral",
